@@ -30,6 +30,10 @@ Contém uma variável de [transformação][doc-transform] que funciona como ânc
 # Item
 Contém quem detém a posse do item através do [EspacoItem][wiki-comp-espacoitem] e métodos de transferência de posse.
 
+|nome|tipo|descrição|
+|:---:|:---:|:---:|
+|MudarPosse(a)|a: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço dado ao argumento `a`|
+
 # Jogador
 
 
