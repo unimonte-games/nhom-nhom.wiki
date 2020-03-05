@@ -37,6 +37,7 @@ Contém quem detém a posse do item através do [EspacoItem][wiki-comp-espacoite
 
 |nome|tipo|descrição|
 |:---:|:---:|:---:|
+|espacoPertencente|[EspacoItem][wiki-comp-espacoitem]|Espaço ocupado por esse item|
 |MudarPosse(novoEspaco)|novoEspaco: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço `novoEspaco`|
 
 # Jogador
