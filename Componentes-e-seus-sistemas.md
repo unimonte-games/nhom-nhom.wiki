@@ -27,12 +27,16 @@ Através da [Callback de Atualização "Update"][doc-update], ele lê a [entrada
 # EspacoItem
 Contém uma variável de [transformação][doc-transform] que funciona como âncora (feito através do grafo de cena) e métodos de mudança de ancoragem, entretanto essa mudança deverá ser feita exclusivamente pelo componente [Item][wiki-comp-item], já que é ele quem detém quem contém a posse do item.
 
+|nome|tipo|descrição|
+|:---:|:---:|:---:|
+|MudarAncora(a)|a: [Transform][doc-transform]|Muda o pai do objeto para o transform `a`|
+
 # Item
 Contém quem detém a posse do item através do [EspacoItem][wiki-comp-espacoitem] e métodos de transferência de posse.
 
 |nome|tipo|descrição|
 |:---:|:---:|:---:|
-|MudarPosse(a)|a: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço dado ao argumento `a`|
+|MudarPosse(a)|a: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço `a`|
 
 # Jogador
 
@@ -46,6 +50,7 @@ Mantém informações de todo o jogo e vive na cena de [Don't Destroy on Load][d
 [doc-vector3]: https://docs.unity3d.com/ScriptReference/Vector3.html
 [doc-input-manager]: https://docs.unity3d.com/Manual/class-InputManager.html "Documentação sobre o gerenciador de entrada do Unity"
 [doc-dontdestroyonload]: https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html
+[doc-transform]: https://docs.unity3d.com/ScriptReference/Transform.html
 
 [doc-cs-float]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types
 
