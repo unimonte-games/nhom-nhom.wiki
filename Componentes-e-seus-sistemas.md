@@ -29,6 +29,7 @@ Contém uma variável de [transformação][doc-transform] que funciona como ânc
 
 |nome|tipo|descrição|
 |:---:|:---:|:---:|
+|ancora|[Transform][doc-transform]|Transform pai|
 |MudarAncora(a)|a: [Transform][doc-transform]|Muda o pai do objeto para o transform `a`|
 
 # Item
