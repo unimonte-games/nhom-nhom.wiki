@@ -30,14 +30,14 @@ Contém uma variável de [transformação][doc-transform] que funciona como ânc
 |nome|tipo|descrição|
 |:---:|:---:|:---:|
 |ancora|[Transform][doc-transform]|Transform pai|
-|MudarAncora(novaAncora)|novaAncora: [Transform][doc-transform]|Muda o pai do objeto para o transform `a`|
+|MudarAncora(novaAncora)|novaAncora: [Transform][doc-transform]|Muda o pai do objeto para o transform `novaAncora`|
 
 # Item
 Contém quem detém a posse do item através do [EspacoItem][wiki-comp-espacoitem] e métodos de transferência de posse.
 
 |nome|tipo|descrição|
 |:---:|:---:|:---:|
-|MudarPosse(novoEspaco)|novoEspaco: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço `a`|
+|MudarPosse(novoEspaco)|novoEspaco: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço `novoEspaco`|
 
 # Jogador
 
