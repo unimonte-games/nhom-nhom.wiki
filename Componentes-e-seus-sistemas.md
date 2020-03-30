@@ -4,17 +4,17 @@ Cada objeto de jogo contém componentes, cada componente implementa algum sistem
 
 Por exemplo, o sistema "maior" da movimentação do personagem é implementado com a adição dos sistemas de Velocidade e ControleJogador.
 
-## Componentes
+# Componentes
 
-# Rotacionador
+## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
 
-## Integração com MagicaVoxel
+# Integração com MagicaVoxel
 
-# IntegracaoMagicaVoxel
+## IntegracaoMagicaVoxel
 Componente principal para a integração. Lê o arquivo .ply da cena - exportado do MagicaVoxel como CloudPoint - e o arquivo de dicionário .txt - o qual armazena que objeto cada código (cor RGB) representa. A partir disso o componente lê o arquivo .ply, procura a relação no dicionário e instancia o objeto referente.
 
-# MenuMagicaVoxel
+## MenuMagicaVoxel
 Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente)
 
 
