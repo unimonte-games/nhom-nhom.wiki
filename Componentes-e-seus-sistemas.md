@@ -4,43 +4,19 @@ Cada objeto de jogo contém componentes, cada componente implementa algum sistem
 
 Por exemplo, o sistema "maior" da movimentação do personagem é implementado com a adição dos sistemas de Velocidade e ControleJogador.
 
-# Velocidade
-Contém direção, [magnitude do vetor][wikipedia-vetor-magn] de velocidade e [relatividade local ou global][doc-space].
+## Componentes
 
-Através da [Callback de Atualização "Update"][doc-update], ele aplica o movimento na direção de "direção" na velocidade "velocidade", relativo ao "relatividade".
+# Rotacionador
+Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
 
-|nome|tipo|descrição|
-|:---:|:---:|:---:|
-|direcao|[Vector3][doc-vector3]|direção do movimento|
-|velocidade|[float][doc-cs-float]|velocidade do movimento (ou, a magnitude do vetor de movimento)|
-|relatividade|[Space][doc-space]|Relatividade do movimento, isso é, se usará os eixos locais ou globais|
+## Integração com MagicaVoxel
 
-# Controle
-Contém controles do personagem.
+# IntegracaoMagicaVoxel
+Componente principal para a integração. Lê o arquivo .ply da cena - exportado do MagicaVoxel como CloudPoint - e o arquivo de dicionário .txt - o qual armazena que objeto cada código (cor RGB) representa. A partir disso o componente lê o arquivo .ply, procura a relação no dicionário e instancia o objeto referente.
 
-Através da [Callback de Atualização "Update"][doc-update], ele lê a [entrada do jogo][doc-input] através de uma [abstração do próprio jogo][wiki-tipos-controlesjogador], e escreve sobre o componente de [Velocidade][wiki-comp-velocidade] e também modifica a posse de item caso o botão de Ação1 seja pressionado com um item próximo.
+# MenuMagicaVoxel
+Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente)
 
-|nome|tipo|descrição|
-|:---:|:---:|:---:|
-|controles|[ControlesJogador][wiki-tipos-controlesjogador]|O sistema lê a entrada usando esses parâmetros|
-
-# EspacoItem
-Contém uma variável de [transformação][doc-transform] que funciona como âncora (feito através do grafo de cena) e métodos de mudança de ancoragem, entretanto essa mudança deverá ser feita exclusivamente pelo componente [Item][wiki-comp-item], já que é ele quem detém quem contém a posse do item.
-
-|nome|tipo|descrição|
-|:---:|:---:|:---:|
-|ancora|[Transform][doc-transform]|Transform pai|
-|MudarAncora(novaAncora)|novaAncora: [Transform][doc-transform]|Muda o pai do objeto para o transform `novaAncora`|
-
-# Item
-Contém quem detém a posse do item através do [EspacoItem][wiki-comp-espacoitem] e métodos de transferência de posse.
-
-|nome|tipo|descrição|
-|:---:|:---:|:---:|
-|espacoPertencente|[EspacoItem][wiki-comp-espacoitem]|Espaço ocupado por esse item|
-|MudarPosse(novoEspaco)|novoEspaco: [EspacoItem][wiki-comp-espacoitem]|Muda a posse do item para o espaço `novoEspaco`|
-
-# Jogador
 
 
 # EstadoDeJogo
