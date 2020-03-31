@@ -1,1 +1,1 @@
-Bem-vindo à Wiki do jogo-de-restaurante-sem-nome!
+Embarque na Wiki do Nhóm-Nhóm | O Restaurante Velejante
