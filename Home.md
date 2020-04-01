@@ -1,4 +1,5 @@
-# Embarque na Wiki do Nhóm-Nhóm | O Restaurante Velejante  
+# Embarque na Wiki do Nhóm-Nhóm | O Restaurante Velejante
+(Inserir_imagem_aqui.png)  
 ## Sinopse  
 Guie o restaurante e a conheça a tripulação de jovens piratas, conhecidos mundialmente por serem cozinheiros exemplares. 
 
