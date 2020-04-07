@@ -49,6 +49,34 @@ Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se c
 
 ## Fila
 É o mesmo conceito de `Cadeiras`, guarda o estado da fila da fase e diversos métodos para se manipular os dados da fila.
+A `Fila` guarda a posição dos clientes através do arranjo de `espacosOcupados`.
+
+## EstadosCliente
+Componente que fica no gameobject do cliente, ele gerencia a adição e remoção dos cinco componentes de estado abaixo e a destruição do cliente quando este finaliza seu ciclo.
+
+## AndaNaFila
+Primeiro estado do cliente, seguindo os dados de `Fila`, ele anda na fila, tem um funcionamento curioso: ele contém uma id única que é automaticamente atribuída e persegue o ponto correspondente a posição de seu id na `Fila`. 
+
+## AndaAteCadeira
+Segundo estado do cliente, ele obtém uma rota através de `Cadeiras` e segue a rota.
+
+## AguardaPrato
+Terceiro estado do cliente, responsável por ativar e entregar o pedido, e depois aguardar o prato.
+
+## ComendoPrato
+Quarto estado do cliente, apenas espera o intervalo de tempo para consumir o prato passar, esse tempo é dado pelo componente `Prato`.
+
+## VaiEmbora
+Quinto e último estado do cliente, ele obtém uma rota através de `Cadeiras` pra sair da cadeira onde está para fora do restaurante.
+
+## Controle
+Componente simples que guarda uma velocidade e um ControlesValores, serve de intermediário.
+
+## ControladorVaiAtePonto
+Controlador que modifica `Controle` para que se ande até um ponto (transform) específico.
+
+## ControladorJogador
+Modifica `Controle` de acordo com a entrada dos eixos do Unity.
 
 ## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
