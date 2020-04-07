@@ -4,11 +4,51 @@ Cada objeto de jogo contém componentes, cada componente implementa algum sistem
 
 Por exemplo, o sistema "maior" da movimentação do personagem é implementado com a adição dos sistemas de Velocidade e ControleJogador.
 
+# Registros
+Arquivo com os registros gerais do jogo
+
 # Componentes
 
 ## GbjID
-
 Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+
+> Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
+
+## Velocidade
+Contém direção e velocidade, esse componente translada o Transform do próprio gameobject.
+
+## EspacoItem
+Componente que serve para abrigar um item, contém métodos de Abrigar, que retorna se o item foi de fato abrigado, e Soltar, que retorna o item solto ou `nulo` caso contrário.
+
+## Item
+Componente que controla aspectos gerais de um item, atualmente protagoniza a posse do mesmo.
+Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas ações através do `EspaçoItem`.
+
+> Observação sobre a posse de um item:
+> Quanto um item `I` pertence ao espaço `E`, o `Item` do item deve ter a variável `espacoPertencente` igual a `E` e o `EspacoItem` de `E` deve ter a variável `itemAbrigado` igual a `I`.
+
+## ObjetosAlcancaveis
+Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
+
+por "X", pode ser a etiqueta do gameobject ou seu id do GbjID;  
+ObjetosAlcancaveis avaliará o GbjID se `etiqueta` começar com o caractere `#`, caso contrário,avaliará a etiqueta do gameobject.
+
+## Transformador
+Aplica translação, rotação e escalonamento através de seus vários parâmetros.
+
+## TrocadorItem
+Contém uma variável `espacoBalcao` do tipo `EspacoItem`, quando esse `EspacoItem` contém um item e o seu `TipoItem` é um pedido, então ele soltará esse item, obterá seu GbjID, e trocará por um gameobject dentro do arranjo `transacoes` correspondente, após isso destruirá o item que foi solto.
+
+O arranjo `transações` é do tipo do registro `Transacao`, que contém uma string `entrada` e um gameobject `saida`, o intuito é que em `saida` contenha o prefab do prato, e `entrada` seja o valor da `id` do `GbjID` do pedido correspondente.
+
+## TipoItem
+Contém uma variável `tipo` do tipo da enumeração `Tipo`, essa enumeração contém os símbolos `Pedido` e `Prato`.
+
+## Cadeiras
+Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
+
+## Fila
+É o mesmo conceito de `Cadeiras`, guarda o estado da fila da fase e diversos métodos para se manipular os dados da fila.
 
 ## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
