@@ -6,6 +6,10 @@ Por exemplo, o sistema "maior" da movimentação do personagem é implementado c
 
 # Componentes
 
+## GbjID
+
+Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+
 ## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
 
@@ -16,11 +20,6 @@ Componente principal para a integração. Lê o arquivo .ply da cena - exportado
 
 ## MenuMagicaVoxel
 Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente)
-
-
-
-# EstadoDeJogo
-Mantém informações de todo o jogo e vive na cena de [Don't Destroy on Load][doc-dontdestroyonload].
 
 [doc-update]: https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html "Documentação da callback Update"
 [doc-space]: https://docs.unity3d.com/ScriptReference/Space.html "Documentação da enumeração Space"
