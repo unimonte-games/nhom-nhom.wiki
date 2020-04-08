@@ -27,6 +27,9 @@ Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas a
 > Observação sobre a posse de um item:
 > Quanto um item `I` pertence ao espaço `E`, o `Item` do item deve ter a variável `espacoPertencente` igual a `E` e o `EspacoItem` de `E` deve ter a variável `itemAbrigado` igual a `I`.
 
+## Prato
+Contém informações do prato, como o `intervalo` de consumo, preço, etc.
+
 ## ObjetosAlcancaveis
 Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
 
@@ -72,11 +75,25 @@ Quinto e último estado do cliente, ele obtém uma rota através de `Cadeiras` p
 ## Controle
 Componente simples que guarda uma velocidade e um ControlesValores, serve de intermediário.
 
+> Observação: abaixo se encontram os componentes controladores e de controle, um ControladorX modifica `Controle`, enquanto que ControleY lê `Controle` e traduz em alguma consequência.
+
 ## ControladorVaiAtePonto
 Controlador que modifica `Controle` para que se ande até um ponto (transform) específico.
 
 ## ControladorJogador
 Modifica `Controle` de acordo com a entrada dos eixos do Unity.
+
+## ControleJogador
+Lê `Controle` e modifica `Velocidade` para que se mova, também integra a jogabilidade de pegar ou soltar itens em mãos.
+
+## ControleCliente
+Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma bastante simplificada do ControleJogador.
+
+## Paciencia
+Contém o nível (sempre decrescente) de paciência e suas configurações, também controla o tamanho e cor de um gameobject para simular uma barra decrescente.
+
+## Recompensa
+Contém configurações de recompensa (pagamento) e um método `ObterRecompensa` que retorna quanto aquele cliente pagou.
 
 ## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
