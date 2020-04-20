@@ -21,8 +21,8 @@ Descrição
 ### Drago
 (Imagem_Drago_aqui.png)  
 Descrição  
-### Ref do André
-(Imagem_RefAndre_aqui.png)  
+### Slimesvaldo
+(Imagem_Slimesvaldo_aqui.png)  
 Descrição  
 ### Sorvete
 (Imagem_Sorvete_aqui.png)  
