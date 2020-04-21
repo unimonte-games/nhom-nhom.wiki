@@ -4,27 +4,41 @@ Espero que esteja pronto para conhecer alguns de nossos _Slimes dos mais variado
 # Conhecendo os Slimes
 Nossa tripulação é caracterizada por acessórios de piratas. - _Yaaargh!_ 🏴‍☠️    
 E nosso mundo, uma fantasiosa civilização de **Slimes** de diferentes espécies e culturas, espalhados pelo mundo.  
+ 
 ## Slimes Jogáveis
 ### O Garçom
-(Imagem_Garçom_aqui.png)
-
+![](https://i.imgur.com/r6vV26I.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição
 ## Slimes Clientes
 ### Gatinha
-![](https://imgur.com/r6vV26I)
-(Imagem_Gatinha_aqui.png)  
-Descrição  
+![](https://i.imgur.com/uhuNYAy.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição
 ### Pingo
-(Imagem_Pingo_aqui.png)  
-Descrição  
+![](https://i.imgur.com/oz7lho9.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição 
 ### Lua
-(Imagem_Lua_aqui.png)  
-Descrição  
+![](https://i.imgur.com/5SyDbUO.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição
 ### Drago
-(Imagem_Drago_aqui.png)  
-Descrição  
+![](https://i.imgur.com/yCkIROO.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição
 ### Slimesvaldo
-(Imagem_Slimesvaldo_aqui.png)  
-Descrição  
+![](https://i.imgur.com/5qrVVPR.png)  
+`Sketch do personagem em desenvolvimento`  
+  
+Descrição
 ### Sorvete
-(Imagem_Sorvete_aqui.png)  
+![](https://i.imgur.com/ipMoZLX.png)  
+`Sketch do personagem em desenvolvimento`  
+  
 Descrição
