@@ -10,6 +10,7 @@ E nosso mundo, uma fantasiosa civilização de **Slimes** de diferentes espécie
 
 ## Slimes Clientes
 ### Gatinha
+![](https://imgur.com/r6vV26I)
 (Imagem_Gatinha_aqui.png)  
 Descrição  
 ### Pingo
