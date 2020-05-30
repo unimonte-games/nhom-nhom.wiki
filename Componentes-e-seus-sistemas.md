@@ -119,13 +119,28 @@ O feedback consiste de um sprite de moedas (que é diferente dependendo do níve
 
 É influenciado pelo [sistema de pausa][sistema-pausa].
 
-## GbjID
-Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+## Paciencia
+Contém o nível (sempre decrescente) de paciência e suas configurações, também controla o tamanho e cor de um gameobject para simular uma barra decrescente e muda o sprite do slime de acordo com seu nível de paciência.
 
-> Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
-## EspacoItem
-Componente que serve para abrigar um item, contém métodos de Abrigar, que retorna se o item foi de fato abrigado, e Soltar, que retorna o item solto ou `nulo` caso contrário.
+## Olhador
+
+Executa um LookAt para um `alvo`.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## OlhadorSuave
+
+Versão alternativa do [Olhador][olhador] em que a rotação ocorre suavemente, pra isso, ele utiliza o [RotacionadorSuave][rotacionador-suave].
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## ObjetosAlcancaveis
+
+Através de um colisor com `isTrigger` ligado, identifica gameobjects dentro da área do colisor.
+
+A string `etiqueta` filtra os gameobjects que podem entrar na `listaObjetos`, que pode ser uma tag ou uma id do [GbjID][gbj-id] se `etiqueta` começar com "#".
 
 ## Item
 Componente que controla aspectos gerais de um item, atualmente protagoniza a posse do mesmo.
@@ -133,6 +148,22 @@ Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas a
 
 > Observação sobre a posse de um item:
 > Quanto um item `I` pertence ao espaço `E`, o `Item` do item deve ter a variável `espacoPertencente` igual a `E` e o `EspacoItem` de `E` deve ter a variável `itemAbrigado` igual a `I`.
+
+## HudLevel
+
+Contém um método para atualizar o campo de texto que mostra a quantidade de moedas do [Cofre][cofre]. 
+
+## EventosAnimacoes
+
+Contém um método `AnimMomento` que recebe uma string, esse método é executada por eeventos chamados pela animação, mandando um identificação pelo parâmetro.
+
+## EspacoItem
+Componente que serve para abrigar um item, contém métodos de Abrigar, que retorna se o item foi de fato abrigado, e Soltar, que retorna o item solto ou `nulo` caso contrário.
+
+## GbjID
+Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+
+> Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
 
 ## ObjetosAlcancaveis
 Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
@@ -182,9 +213,6 @@ Lê `Controle` e modifica `Velocidade` para que se mova, também integra a jogab
 ## ControleCliente
 Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma bastante simplificada do ControleJogador.
 
-## Paciencia
-Contém o nível (sempre decrescente) de paciência e suas configurações, também controla o tamanho e cor de um gameobject para simular uma barra decrescente.
-
 # Integração com MagicaVoxel
 
 ## IntegracaoMagicaVoxel
@@ -212,3 +240,7 @@ Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramen
 [wiki-comp-estadodejogo]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Componentes-e-seus-sistemas#estadodejogo
 [wiki-tipos-controlesjogador]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Tipos#controlesjogador
 [sistema-pausa] https://github.com/unimonte-games/nhom-nhom/wiki/
+[olhador] https://github.com/unimonte-games/nhom-nhom/wiki/
+[rotacionador-suave] https://github.com/unimonte-games/nhom-nhom/wiki/
+[gbj-id] https://github.com/unimonte-games/nhom-nhom/wiki/
+[cofre] https://github.com/unimonte-games/nhom-nhom/wiki/
