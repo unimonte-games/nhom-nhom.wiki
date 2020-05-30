@@ -138,9 +138,10 @@ Versão alternativa do [Olhador][olhador] em que a rotação ocorre suavemente, 
 
 ## ObjetosAlcancaveis
 
-Através de um colisor com `isTrigger` ligado, identifica gameobjects dentro da área do colisor.
+Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
 
-A string `etiqueta` filtra os gameobjects que podem entrar na `listaObjetos`, que pode ser uma tag ou uma id do [GbjID][gbj-id] se `etiqueta` começar com "#".
+por "X", pode ser a etiqueta do gameobject ou seu id do GbjID;  
+ObjetosAlcancaveis avaliará o [GbjID][gbj-id] se `etiqueta` começar com o caractere `#`, caso contrário,avaliará a etiqueta do gameobject.
 
 ## Item
 Componente que controla aspectos gerais de um item, atualmente protagoniza a posse do mesmo.
@@ -153,6 +154,11 @@ Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas a
 
 Contém um método para atualizar o campo de texto que mostra a quantidade de moedas do [Cofre][cofre]. 
 
+## GbjID
+Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+
+> Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
+
 ## EventosAnimacoes
 
 Contém um método `AnimMomento` que recebe uma string, esse método é executada por eeventos chamados pela animação, mandando um identificação pelo parâmetro.
@@ -160,16 +166,17 @@ Contém um método `AnimMomento` que recebe uma string, esse método é executad
 ## EspacoItem
 Componente que serve para abrigar um item, contém métodos de Abrigar, que retorna se o item foi de fato abrigado, e Soltar, que retorna o item solto ou `nulo` caso contrário.
 
-## GbjID
-Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
+## Cofre 
 
-> Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
+Recebe o pagamento e faz com que o [HudLevel][hudlevel] se atualize.
 
-## ObjetosAlcancaveis
-Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
+## BolhaCliente
 
-por "X", pode ser a etiqueta do gameobject ou seu id do GbjID;  
-ObjetosAlcancaveis avaliará o GbjID se `etiqueta` começar com o caractere `#`, caso contrário,avaliará a etiqueta do gameobject.
+Componente responsável por gerenciar a bolha de desejo do cliente, mudando sua transformação via TransformacaoLerp e o sprite interno da bolha.
+
+## AdicionarJogadores
+
+Ao apertar `Return` (também conhecido como `Enter`) um jogador novo é instanciado, com uma cor de contorno diferente.
 
 ## Cadeiras
 Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
