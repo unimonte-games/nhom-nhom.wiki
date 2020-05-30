@@ -192,23 +192,34 @@ Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se c
 ## EstadosCliente
 Componente que fica no gameobject do cliente, ele gerencia a adição e remoção dos cinco componentes de estado abaixo e a destruição do cliente quando este finaliza seu ciclo.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 ## AndaNaFila
 Primeiro estado do cliente, seguindo os dados de `Fila`, ele anda na fila, tem um funcionamento curioso: ele contém uma id única que é automaticamente atribuída e persegue o ponto correspondente a posição de seu id na `Fila`. 
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## AndaAteCadeira
 Segundo estado do cliente, ele obtém uma rota através de `Cadeiras` e segue a rota.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 ## AguardaPrato
 Terceiro estado do cliente, responsável por ativar e entregar o pedido, e depois aguardar o prato.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## ComendoPrato
 Quarto estado do cliente, apenas espera o intervalo de tempo para consumir o prato passar, esse tempo é dado pelo componente `Prato`.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## VaiEmbora
 Quinto e último estado do cliente, ele obtém uma rota através de `Cadeiras` pra sair da cadeira onde está para fora do restaurante.
 
 É influenciado pelo [sistema de pausa][sistema-pausa].
+
+# Controles e Controladores
 
 ## Controle
 Componente simples que guarda uma velocidade e um ControlesValores, serve de intermediário.
