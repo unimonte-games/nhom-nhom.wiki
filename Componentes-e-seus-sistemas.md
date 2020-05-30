@@ -256,6 +256,17 @@ Componente principal para a integração. Lê o arquivo .ply da cena - exportado
 ## MenuMagicaVoxel
 Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente)
 
+# Sons
+
+## SistemaEfeitoSonoro
+
+Sistema de efeito sonoro, contém um método estático pra instanciar um gameobject que emitirá um efeito sonoro.
+
+## DisparadorEfeitoSonoro
+Reside no gameobject de emissão de efeito sonoro e contém método público para a emissão do mesmo.
+
+Após a emissão do efeito sonoro somado com a duração do mesmo, o gameobject é autodestruído.
+
 [doc-update]: https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html "Documentação da callback Update"
 [doc-space]: https://docs.unity3d.com/ScriptReference/Space.html "Documentação da enumeração Space"
 [doc-input]: https://docs.unity3d.com/ScriptReference/Input.html "Documentação da classe Input"
