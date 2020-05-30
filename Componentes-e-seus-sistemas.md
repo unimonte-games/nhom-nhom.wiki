@@ -63,6 +63,62 @@ Os arranjos se referem os valores inicial e final.
 
 Há também uma variável `t` que está no intervalo 0 e 1, se referindo ao valor que é passado pelo Lerp (passando antes pelo resultado da curva).
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## TipoItem
+Contém uma variável `tipo` do tipo da enumeração `Tipo`, essa enumeração contém os símbolos `Pedido` e `Prato`.
+
+## SistemaPausa
+
+O sistema de pausa guarda uma booleana `pausado` que indica se o jogo está pausado ou não (todos os componentes influenciados pelo sistema de pausa analisa essa booleana).
+
+O jogo é pausado ou resumido com o botão Escape. Ao pausar, um menu de pause é mostrado, e um dos seus botões resume o jogo.
+
+## SistemaCamera
+
+A câmera do jogo está sempre seguindo o ponto médio entre os jogadores e aproxima ou se distancia desse ponto médio via os botões `+` ou `=` e `-` respectivamente.
+
+O rolamento do mouse também muda essa aproximação.
+
+A aproximação ocorre pela manipulação do [Field of View da câmera](https://docs.unity3d.com/ScriptReference/Camera-fieldOfView.html).
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## SegueAlturaDeChao
+
+Emite um Raycast(https://en.wikipedia.org/wiki/Ray_casting) contra o chão e define a posição do próprio gameobject como a posição do ponto de colisão desse raycast somado com um vetor de deslocamento.
+
+O Raycast emitido apenas colide com as camadas definidas pela variável `camada`.
+
+## RotacionadorSuave
+
+Rotaciona um Transform `tr` suavemente.
+
+## Rotacionador
+Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
+
+## Recompensa
+Contém configurações de recompensa (pagamento) e um método `ObterRecompensa` que retorna quanto aquele cliente pagou.
+
+## Prato
+Contém informações do prato, como o `intervalo` de consumo, preço, etc.
+
+Também altera a cor de um dos materiais do prato.
+
+## Pedido
+
+Contém dados como o id do prato, cor do prato e possíveis pratos.
+
+Também emite um efeito sonoro.
+
+## PagamentoFeedback
+
+Contém todos os dados e configurações para um feedback visual ao jogador quando o slime paga pelo prato ao ir embora.
+
+O feedback consiste de um sprite de moedas (que é diferente dependendo do nível paciência do slime) subindo suavemente, mantendo-se por um tempo e então desaparecendo aos poucos.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 ## GbjID
 Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
 
@@ -78,17 +134,11 @@ Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas a
 > Observação sobre a posse de um item:
 > Quanto um item `I` pertence ao espaço `E`, o `Item` do item deve ter a variável `espacoPertencente` igual a `E` e o `EspacoItem` de `E` deve ter a variável `itemAbrigado` igual a `I`.
 
-## Prato
-Contém informações do prato, como o `intervalo` de consumo, preço, etc.
-
 ## ObjetosAlcancaveis
 Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor de "X" igual a `etiqueta`.
 
 por "X", pode ser a etiqueta do gameobject ou seu id do GbjID;  
 ObjetosAlcancaveis avaliará o GbjID se `etiqueta` começar com o caractere `#`, caso contrário,avaliará a etiqueta do gameobject.
-
-## TipoItem
-Contém uma variável `tipo` do tipo da enumeração `Tipo`, essa enumeração contém os símbolos `Pedido` e `Prato`.
 
 ## Cadeiras
 Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
@@ -134,12 +184,6 @@ Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma ba
 
 ## Paciencia
 Contém o nível (sempre decrescente) de paciência e suas configurações, também controla o tamanho e cor de um gameobject para simular uma barra decrescente.
-
-## Recompensa
-Contém configurações de recompensa (pagamento) e um método `ObterRecompensa` que retorna quanto aquele cliente pagou.
-
-## Rotacionador
-Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
 
 # Integração com MagicaVoxel
 
