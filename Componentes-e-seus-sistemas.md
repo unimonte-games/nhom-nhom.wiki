@@ -246,8 +246,8 @@ Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramen
 [wiki-comp-jogador]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Componentes-e-seus-sistemas#jogador
 [wiki-comp-estadodejogo]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Componentes-e-seus-sistemas#estadodejogo
 [wiki-tipos-controlesjogador]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Tipos#controlesjogador
-[sistema-pausa] https://github.com/unimonte-games/nhom-nhom/wiki/
-[olhador] https://github.com/unimonte-games/nhom-nhom/wiki/
-[rotacionador-suave] https://github.com/unimonte-games/nhom-nhom/wiki/
-[gbj-id] https://github.com/unimonte-games/nhom-nhom/wiki/
-[cofre] https://github.com/unimonte-games/nhom-nhom/wiki/
+[sistema-pausa]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#sistemacamera
+[olhador]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#olhador
+[rotacionador-suave]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#rotacionadorsuave
+[gbj-id]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#gbjid
+[cofre]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#cofre
