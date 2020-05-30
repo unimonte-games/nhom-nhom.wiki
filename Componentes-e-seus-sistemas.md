@@ -178,12 +178,16 @@ Componente responsável por gerenciar a bolha de desejo do cliente, mudando sua 
 
 Ao apertar `Return` (também conhecido como `Enter`) um jogador novo é instanciado, com uma cor de contorno diferente.
 
-## Cadeiras
-Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
+# Estado de Jogo
 
 ## Fila
 É o mesmo conceito de `Cadeiras`, guarda o estado da fila da fase e diversos métodos para se manipular os dados da fila.
 A `Fila` guarda a posição dos clientes através do arranjo de `espacosOcupados`.
+
+## Cadeiras
+Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
+
+# Estado Cliente
 
 ## EstadosCliente
 Componente que fica no gameobject do cliente, ele gerencia a adição e remoção dos cinco componentes de estado abaixo e a destruição do cliente quando este finaliza seu ciclo.
@@ -200,8 +204,11 @@ Terceiro estado do cliente, responsável por ativar e entregar o pedido, e depoi
 ## ComendoPrato
 Quarto estado do cliente, apenas espera o intervalo de tempo para consumir o prato passar, esse tempo é dado pelo componente `Prato`.
 
+
 ## VaiEmbora
 Quinto e último estado do cliente, ele obtém uma rota através de `Cadeiras` pra sair da cadeira onde está para fora do restaurante.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## Controle
 Componente simples que guarda uma velocidade e um ControlesValores, serve de intermediário.
