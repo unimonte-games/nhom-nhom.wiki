@@ -4,18 +4,69 @@ Cada objeto de jogo contém componentes, cada componente implementa algum sistem
 
 Por exemplo, o sistema "maior" da movimentação do personagem é implementado com a adição dos sistemas de Velocidade e ControleJogador.
 
-# Registros
-Arquivo com os registros gerais do jogo
+# Tipos
+
+## Registros
+Declarações de alguns registros gerais do jogo
+
+* ControlesEixos: contém strings com os nomes dos eixos horizontal, vertical, ação 1 e ação 2 (esse que não é utilizado pelo jogo)
+* ControlesValores: contém os valores dos eixos analógicos (horizontal e vertical) e digitais (eixo 1 e 2)
+* Transacao: contém uma string de entrada e um GameObject de saída, é utilizado para criar uma associação entre os dois dados.
+
+## Enumerações
+Declara enumerações usadas na programação do jogo
+
+* Camadas: guarda o número correspondente a alguma camada.
+* Cenas: identifica cenas e seus índices na lista de cenas do Unity.
+* EfeitoSonoro: identifica os efeitos sonoros do jogo
+
+# Shading
+
+O jogo utiliza shaders costumizados para os slimes e os cenários, sendo para cada um um shader diferente.
+Ambos são construídos através da ferramenta Shadergraph, do Unity.
+
+O shader dos cenários é do tipo PBR, que resulta em propriedades "físicas", os cálculos de iluminação são feitos pelo próprio Unity, aproveitando assim as fontes de luzes presentes na cena.
+
+Entretanto o shader dos slimes é do tipo Unlit, que resulta numa cor, sendo esta a cor do pixel apresentado em tela, ele contém a vantagem de ter muito mais controle sobre como é feita a renderização, entretanto, as luzes precisam ser alimentadas externamente via código.
+
+## AlimentarShaderStd
+
+Este código contém um arranjo de materiais dos slimes, cujo é iterado para que haja a alimentação do vetor da luz dos materiais.
+
+Há presente o arranjo de materiais de cenário, entretanto trata-se de uma variável obsoleta já que seu processamento não é mais necessário (por suar PBR).
 
 # Componentes
+
+## Velocidade
+Contém direção e velocidade, esse componente translada o Transform do próprio gameobject.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## TrocadorItem
+Contém uma variável `espacoBalcao` do tipo `EspacoItem`, quando esse `EspacoItem` contém um item e o seu `TipoItem` é um pedido, então ele soltará esse item, obterá seu GbjID, e trocará por um gameobject dentro do arranjo `transacoes` correspondente, após isso destruirá o item que foi solto.
+
+O arranjo `transações` é do tipo do registro `Transacao`, que contém uma string `entrada` e um gameobject `saida`, o intuito é que em `saida` contenha o prefab do prato, e `entrada` seja o valor da `id` do `GbjID` do pedido correspondente.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## Transformador
+Aplica translação, rotação e escalonamento através de seus vários parâmetros.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
+## TransformacaoLerp
+
+Contém uma variável de curva para melhorar visualmente o movimento, e dois arranjos de vetores com três entradas.
+
+Cada entrada se refere à posição, rotação e escala.
+Os arranjos se referem os valores inicial e final.
+
+Há também uma variável `t` que está no intervalo 0 e 1, se referindo ao valor que é passado pelo Lerp (passando antes pelo resultado da curva).
 
 ## GbjID
 Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
 
 > Obs: Todo `id` deve começar começar com o caractere `#`, por convenção, seguido de uma categoria e depois de um nome único, por exemplo, `#prato macarrão`.
-
-## Velocidade
-Contém direção e velocidade, esse componente translada o Transform do próprio gameobject.
 
 ## EspacoItem
 Componente que serve para abrigar um item, contém métodos de Abrigar, que retorna se o item foi de fato abrigado, e Soltar, que retorna o item solto ou `nulo` caso contrário.
@@ -35,14 +86,6 @@ Com a ajuda de um colisor gatilho, ele detecta qualquer gameobject com o valor d
 
 por "X", pode ser a etiqueta do gameobject ou seu id do GbjID;  
 ObjetosAlcancaveis avaliará o GbjID se `etiqueta` começar com o caractere `#`, caso contrário,avaliará a etiqueta do gameobject.
-
-## Transformador
-Aplica translação, rotação e escalonamento através de seus vários parâmetros.
-
-## TrocadorItem
-Contém uma variável `espacoBalcao` do tipo `EspacoItem`, quando esse `EspacoItem` contém um item e o seu `TipoItem` é um pedido, então ele soltará esse item, obterá seu GbjID, e trocará por um gameobject dentro do arranjo `transacoes` correspondente, após isso destruirá o item que foi solto.
-
-O arranjo `transações` é do tipo do registro `Transacao`, que contém uma string `entrada` e um gameobject `saida`, o intuito é que em `saida` contenha o prefab do prato, e `entrada` seja o valor da `id` do `GbjID` do pedido correspondente.
 
 ## TipoItem
 Contém uma variável `tipo` do tipo da enumeração `Tipo`, essa enumeração contém os símbolos `Pedido` e `Prato`.
@@ -124,3 +167,4 @@ Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramen
 [wiki-comp-jogador]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Componentes-e-seus-sistemas#jogador
 [wiki-comp-estadodejogo]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Componentes-e-seus-sistemas#estadodejogo
 [wiki-tipos-controlesjogador]: https://github.com/unimonte-games/jogo-de-restaurante-sem-nome/wiki/Tipos#controlesjogador
+[sistema-pausa] https://github.com/unimonte-games/nhom-nhom/wiki/
