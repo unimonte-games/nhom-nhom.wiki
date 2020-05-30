@@ -94,6 +94,8 @@ O Raycast emitido apenas colide com as camadas definidas pela variável `camada`
 
 Rotaciona um Transform `tr` suavemente.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 ## Rotacionador
 Realiza a verificação dos 4 lados do objeto - através de Raycasts - procurando por um componente GbjID. Caso encontrado, é verificado se o id presente neste objeto é igual à variável "alvo", caso correto o objeto em questão é rotacionado em direção ao objeto encontrado.
 
@@ -178,11 +180,15 @@ Componente responsável por gerenciar a bolha de desejo do cliente, mudando sua 
 
 Ao apertar `Return` (também conhecido como `Enter`) um jogador novo é instanciado, com uma cor de contorno diferente.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 # Estado de Jogo
 
 ## Fila
 É o mesmo conceito de `Cadeiras`, guarda o estado da fila da fase e diversos métodos para se manipular os dados da fila.
 A `Fila` guarda a posição dos clientes através do arranjo de `espacosOcupados`.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## Cadeiras
 Guarda o estado das cadeiras da fase e métodos para se obter uma rota para se chegar nelas, obter uma rota para sair do restaurante, e se existe alguma vaga no restaurante.
@@ -235,8 +241,12 @@ Modifica `Controle` de acordo com a entrada dos eixos do Unity.
 ## ControleJogador
 Lê `Controle` e modifica `Velocidade` para que se mova, também integra a jogabilidade de pegar ou soltar itens em mãos.
 
+É influenciado pelo [sistema de pausa][sistema-pausa].
+
 ## ControleCliente
 Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma bastante simplificada do ControleJogador.
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 # Integração com MagicaVoxel
 
