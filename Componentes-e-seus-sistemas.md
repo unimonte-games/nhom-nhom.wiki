@@ -31,6 +31,8 @@ Contém uma variável `espacoBalcao` do tipo `EspacoItem`, quando esse `EspacoIt
 
 O arranjo `transações` é do tipo do registro `Transacao`, que contém uma string `entrada` e um gameobject `saida`, o intuito é que em `saida` contenha o prefab do prato, e `entrada` seja o valor da `id` do `GbjID` do pedido correspondente.
 
+Também inicia o Temporizador, passando a duração do preparo do prato.
+
 É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## Transformador
@@ -51,6 +53,12 @@ Há também uma variável `t` que está no intervalo 0 e 1, se referindo ao valo
 
 ## TipoItem
 Contém uma variável `tipo` do tipo da enumeração `Tipo`, essa enumeração contém os símbolos `Pedido` e `Prato`.
+
+## Temporizador
+
+Controla os aspectos visuais do temporizador (objeto que indica visualmente o quanto do prato está pronto).
+
+É influenciado pelo [sistema de pausa][sistema-pausa].
 
 ## SistemaPausa
 
