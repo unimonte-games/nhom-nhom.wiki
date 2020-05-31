@@ -1,7 +1,16 @@
 # Registros
+Declarações de alguns registros gerais do jogo
 
-## ControlesJogador
-Abstraí [eixos][doc-input-manager] para cada jogador.
+* ControlesEixos: contém strings com os nomes dos eixos horizontal, vertical, ação 1 e ação 2 (esse que não é utilizado pelo jogo)
+* ControlesValores: contém os valores dos eixos analógicos (horizontal e vertical) e digitais (eixo 1 e 2)
+* Transacao: contém uma string de entrada e um GameObject de saída, é utilizado para criar uma associação entre os dois dados.
+
+# Enumerações
+Declara enumerações usadas na programação do jogo
+
+* Camadas: guarda o número correspondente a alguma camada.
+* Cenas: identifica cenas e seus índices na lista de cenas do Unity.
+* EfeitoSonoro: identifica os efeitos sonoros do jogo
 
 
 [doc-update]: https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html "Documentação da callback Update"
