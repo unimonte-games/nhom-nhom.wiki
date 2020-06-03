@@ -148,7 +148,17 @@ Contém métodos de DefinirPosse e LimparPosse, procure entretanto fazer essas a
 
 ## HudLevel
 
-Contém um método para atualizar o campo de texto que mostra a quantidade de moedas do [Cofre][cofre]. 
+Contém um método para atualizar o campo de texto que mostra a quantidade de moedas do [Cofre][cofre] e a quantidade de clientes presente em [fila].
+
+## TrocadorMaterial
+Recebe uma lista de materiais e define o material do MeshRenderer onde se encontra com um índice aleatório da lista ao iniciar a cena.
+
+## TrocaCena
+Utiliza o enumerador Cenas para se locomover entre cenas.
+O método 'avancaCena' utiliza o nome da cena atual para encontrar a posição seguinte no enumerador. É possível também carregar uma cena específica, recarregar a cena atual ou fechar a cena (o que fecha o jogo).
+
+## MenuRelatorio
+Gera o relatório da fase. A pontuação por estrelas representa a porcentagem de moedas obtidas referente ao 'cofreObjetivo'
 
 ## GbjID
 Contém uma string `id`, o intuito é identificar o objeto de forma única, o intuito é substituir a etiqueta (tag), visto que esse identifica o objeto de forma abrangente.
@@ -241,21 +251,6 @@ Lê `Controle` e modifica `Velocidade` para que se mova, também integra a jogab
 Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma bastante simplificada do ControleJogador.
 
 É influenciado pelo [sistema de pausa][sistema-pausa].
-
-## TrocadorMaterial
-Recebe uma lista de materiais e define o material do MeshRenderer onde se encontra com um índice aleatório da lista ao iniciar a cena.
-
-## TrocaCena
-Utiliza o enumerador Cenas para se locomover entre cenas.
-O método 'avancaCena' utiliza o nome da cena atual para encontrar a posição seguinte no enumerador. É possível também carregar uma cena específica, recarregar a cena atual ou fechar a cena (o que fecha o jogo).
-
-## HudLevel
-Atualiza o canvas de HUD.
-
-É influenciado pelo [cofre][fila].
-
-## MenuRelatorio
-Gera o relatório da fase. A pontuação por estrelas representa a porcentagem de moedas obtidas referente ao 'cofreObjetivo'
 
 # Integração com MagicaVoxel
 
