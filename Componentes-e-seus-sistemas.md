@@ -66,6 +66,8 @@ O sistema de pausa guarda uma booleana `pausado` que indica se o jogo está paus
 
 O jogo é pausado ou resumido com o botão Escape. Ao pausar, um menu de pause é mostrado, e um dos seus botões resume o jogo.
 
+Há uma booleana de 'pausaForcada'. Quando ativada, o jogo não pode ser retomado pelo jogador. Utilizado no [menu de relatorio]
+
 ## SistemaCamera
 
 A câmera do jogo está sempre seguindo o ponto médio entre os jogadores e aproxima ou se distancia desse ponto médio via os botões `+` ou `=` e `-` respectivamente.
@@ -240,13 +242,28 @@ Lê `Controle` e modifica `Velocidade` de acordo, de certa forma é uma forma ba
 
 É influenciado pelo [sistema de pausa][sistema-pausa].
 
+## TrocadorMaterial
+Recebe uma lista de materiais e define o material do MeshRenderer onde se encontra com um índice aleatório da lista ao iniciar a cena.
+
+## TrocaCena
+Utiliza o enumerador Cenas para se locomover entre cenas.
+O método 'avancaCena' utiliza o nome da cena atual para encontrar a posição seguinte no enumerador. É possível também carregar uma cena específica, recarregar a cena atual ou fechar a cena (o que fecha o jogo).
+
+## HudLevel
+Atualiza o canvas de HUD.
+
+É influenciado pelo [cofre][fila].
+
+## MenuRelatorio
+Gera o relatório da fase. A pontuação por estrelas representa a porcentagem de moedas obtidas referente ao 'cofreObjetivo'
+
 # Integração com MagicaVoxel
 
 ## IntegracaoMagicaVoxel
-Componente principal para a integração. Lê o arquivo .ply da cena - exportado do MagicaVoxel como CloudPoint - e o arquivo de dicionário .txt - o qual armazena que objeto cada código (cor RGB) representa. A partir disso o componente lê o arquivo .ply, procura a relação no dicionário e instancia o objeto referente.
+Componente principal para a integração. Lê o arquivo .ply da cena - exportado do MagicaVoxel como CloudPoint - e o arquivo de dicionário .txt - o qual armazena que objeto cada código (cor RGB) representa. A partir disso o componente lê o arquivo .ply, procura a relação no dicionário e instancia o objeto referente. É possível gerar um novo cenário ou atualizar um cenário existente, o qual se encontra dentro de um prefab.
 
 ## MenuMagicaVoxel
-Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente)
+Componente responsável por apresentar o menu "MagicaVoxel" na barra de ferramentas do Unity. Através dele são executados os métodos do IntegracaoMagicaVoxel. No submenu "Configurações" é possível escolher o arquivo .ply, o arquivo de dicionário e verificar a estrutura do dicionário armazenado na memória (para verificar se a leitura do arquivo ocorreu corretamente).
 
 # Sons
 
@@ -282,3 +299,5 @@ Após a emissão do efeito sonoro somado com a duração do mesmo, o gameobject 
 [rotacionador-suave]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#rotacionadorsuave
 [gbj-id]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#gbjid
 [cofre]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#cofre
+[fila]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#fila
+[menu de relatorio]: https://github.com/unimonte-games/nhom-nhom/wiki/Componentes-e-seus-sistemas#menurelatorio
