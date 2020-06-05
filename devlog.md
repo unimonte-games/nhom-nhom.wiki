@@ -41,6 +41,14 @@ Foi desenhada as sketchs dos slimes.
 
 # 4ª Semana  [09/Abr, 16/Abr[
 
+Início da modelagem dos slimes.
+
+![modelagem inicial dos slimes](https://cdn.discordapp.com/attachments/689218283731419313/700116313795723324/unknown.png)
+
+[As modelagens de cenário foram integradas ao projeto e à integração do voxel][PR26].
+
+[Correções e implementações diversas][PR25], como Sistema de pagamento, instanciação de clientes, e intervalos.
+
 # 5ª Semana  [16/Abr, 23/Abr[
 
 # 6ª Semana  [23/Abr, 30/Abr[
@@ -62,3 +70,5 @@ Foi desenhada as sketchs dos slimes.
 [PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
 [PR8]: https://github.com/unimonte-games/nhom-nhom/pull/8
 [PR9]: https://github.com/unimonte-games/nhom-nhom/pull/9
+[PR26]: https://github.com/unimonte-games/nhom-nhom/pull/26
+[PR25]: https://github.com/unimonte-games/nhom-nhom/pull/25
