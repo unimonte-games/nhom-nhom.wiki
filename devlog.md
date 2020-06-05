@@ -183,7 +183,63 @@ Nova fase feita pra ser a primeira e mais fácil.
 
 ![fase tutorial unity](https://cdn.discordapp.com/attachments/689916557018923044/712821369066225674/unknown.png)
 
+Sistema de pausa implementado
+
 # 10ª Semana [21/Mai, 28/Mai[
+
+Logotipo textual e iconográfico feitos.
+
+![logotipo texto](https://cdn.discordapp.com/attachments/690217060835393684/713032167739097088/Logotipo-Nhom-BordaEscura.png)
+
+![logotipo](https://cdn.discordapp.com/attachments/690217060835393684/713032365353599027/slimeCaveiraQ.png)
+
+Início da implementação do menu
+
+![menu provisório](https://cdn.discordapp.com/attachments/690217060835393684/713033946371325993/unknown.png)
+
+Slimotes reiterados.
+
+![novos slimotes](https://cdn.discordapp.com/attachments/690217060835393684/713458441150267472/unknown.png)
+
+Shader das comidas.
+
+![comidas shader](https://cdn.discordapp.com/attachments/690217060835393684/713551192663261214/unknown.png)
+
+Efeitos sonoros e música implementados.
+
+Sistema de câmera implementado.
+
+![Sistema de câmera](https://cdn.discordapp.com/attachments/690217060835393684/714232800408109136/ezgif.com-optimize2.gif)
+
+Sprites da barra de paciência e do temporizador feitos.
+
+![sprite barra](https://cdn.discordapp.com/attachments/690217060835393684/714480272099246120/unknown.png)
+
+Barra de paciência e slimote implementados.
+
+![barra de paciência](https://cdn.discordapp.com/attachments/690217060835393684/715356882411192320/nhom-nhom-gif.gif)
+
+Ajustes no posicionamento dos slimotes com a paciência.
+
+![paciência ajustada](https://cdn.discordapp.com/attachments/690217060835393684/715371377368236062/unknown.png)
+
+Adaptação dos shaders dos slimes para receber texturas.
+
+Atualização das imagens das comidas nas bolhas de desejo e o colorir das comidas.
+
+![comidas coloridas](https://cdn.discordapp.com/attachments/690217060835393684/713871958940319755/unknown.png)
+
+correção da bolha de desejo que não se escondia direito.
+
+Implementação do feedback de pagamento.
+
+![feedback pagamento](https://cdn.discordapp.com/attachments/690217060835393684/715356882411192320/nhom-nhom-gif.gif)
+
+[Sistema de fases implementado][PR45].
+
+[Sistema de pausa implementado][PR46].
+
+![pausa funcionando](https://cdn.discordapp.com/attachments/690217060835393684/715408998706184244/nhom-nhom-gif.gif)
 
 # 11ª Semana [28/Mai, 04/Jun[
 
@@ -199,3 +255,4 @@ Nova fase feita pra ser a primeira e mais fácil.
 [PR41]: https://github.com/unimonte-games/nhom-nhom/pull/41
 [PR42]: https://github.com/unimonte-games/nhom-nhom/pull/42
 [PR43]: https://github.com/unimonte-games/nhom-nhom/pull/43
+[PR44]: https://github.com/unimonte-games/nhom-nhom/pull/44
