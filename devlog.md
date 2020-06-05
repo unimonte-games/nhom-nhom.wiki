@@ -225,6 +225,8 @@ Ajustes no posicionamento dos slimotes com a paciência.
 
 Adaptação dos shaders dos slimes para receber texturas.
 
+![slimes](https://cdn.discordapp.com/attachments/689611716215963700/713540810066493510/unknown.png)
+
 Atualização das imagens das comidas nas bolhas de desejo e o colorir das comidas.
 
 ![comidas coloridas](https://cdn.discordapp.com/attachments/690217060835393684/713871958940319755/unknown.png)
@@ -239,11 +241,45 @@ Implementação do feedback de pagamento.
 
 [Sistema de pausa implementado][PR46].
 
+![pausa provisória](https://cdn.discordapp.com/attachments/690217060835393684/715408998706184244/nhom-nhom-gif.gif)
+
 ![pausa funcionando](https://cdn.discordapp.com/attachments/690217060835393684/715408998706184244/nhom-nhom-gif.gif)
+
+Ajuste das cores dos botões.
+
+Texturização da pilastra e imagens do balcão.
 
 # 11ª Semana [28/Mai, 04/Jun[
 
+[Menus com sistema de fases completo][PR47]
+
+![seleção de fases](https://cdn.discordapp.com/attachments/690217060835393684/715468030662148116/unknown.png)
+
+[Temporizador implementado][PR48]
+
+![temporizador](https://cdn.discordapp.com/attachments/690217060835393684/716472772347428954/nhom-nhom-gif.gif)
+
+[Diversos ajustes nas fases][PR49]
+
+![barreias invisíveis](https://cdn.discordapp.com/attachments/690217060835393684/715468432258105354/unknown.png)
+
+Nova fase feita.
+
+![nova fase](https://cdn.discordapp.com/attachments/690217060835393684/715474211677798450/unknown.png)
+
+Documentação dos componentes completa.
+
+Slime vai embora quando zera a paciência.
+
+Imagens aplicadas no feedback de pagamento.
+
+Botões com fundo clareado.
+
 # Período Final [04/Jun, 08/Jun]
+
+Ajustes, correções, balanceamento.
+
+Documentação do devlog.
 
 [PR4]: https://github.com/unimonte-games/nhom-nhom/pull/4
 [PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
