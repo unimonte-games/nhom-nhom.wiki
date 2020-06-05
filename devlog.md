@@ -3,6 +3,10 @@ O período oficial de desenvolvimento se iniciou a partir de 19 de março, entre
 # 1ª Semana  [19/Mar, 26/Mar[
 O desenho do nível foi criado através de um [editor de voxel](https://ephtracy.github.io/index.html), dessa forma, nessa semana foi programada uma [integração entre o voxel exportado pelo editor e o Unity][PR7], que lê e interpreta o arquivo de voxel e gera um cenário via instâncias de prefabs.
 
+![1º Voxel da 1ª fase](https://cdn.discordapp.com/attachments/689916557018923044/692109094718275654/unknown.png)
+
+![Aplicação no Unity](https://cdn.discordapp.com/attachments/689916557018923044/702204943255470151/unknown.png)
+
 Além disso, a [jogabilidade pré-programada foi solidificada][PR4], com as correções de alguns problemas existentes.
 
 ![imagem do protótipo](https://cdn.discordapp.com/attachments/690217060835393684/690217295670542421/unknown.png)
@@ -50,6 +54,20 @@ Início da modelagem dos slimes.
 [Correções e implementações diversas][PR25], como Sistema de pagamento, instanciação de clientes, e intervalos.
 
 # 5ª Semana  [16/Abr, 23/Abr[
+
+Ajustes nas modelagens dos slimes.
+
+![slime gata ajustada](https://cdn.discordapp.com/attachments/689218283731419313/702650127587868755/unknown.png)
+
+Primeiro rascunho dos "slimotes" (emotes de slimes).
+
+![1º rascunho dos slimotes](https://cdn.discordapp.com/attachments/690235597662453859/701796449243103242/image0.png)
+
+Coleta das músicas e efeitos sonoros usados no projeto.
+
+Implementação das rotas dos clientes.
+
+![clientes sentando à mesa](https://cdn.discordapp.com/attachments/689216148818100422/702701877888024606/ezgif.com-optimize.gif)
 
 # 6ª Semana  [23/Abr, 30/Abr[
 
