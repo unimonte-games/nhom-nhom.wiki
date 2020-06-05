@@ -1,4 +1,17 @@
+O período oficial de desenvolvimento se iniciou a partir de 19 de março, entretanto, o desenvolvimento do jogo já havia se inciado antes.
+
 # 1ª Semana  [19/Mar, 26/Mar[
+O desenho do nível foi criado através de um [editor de voxel](https://ephtracy.github.io/index.html), dessa forma, nessa semana foi programada uma [integração entre o voxel exportado pelo editor e o Unity][PR7], que lê e interpreta o arquivo de voxel e gera um cenário via instâncias de prefabs.
+
+Além disso, a [jogabilidade pré-programada foi solidificada][PR4], com as correções de alguns problemas existentes.
+
+![imagem do protótipo](https://cdn.discordapp.com/attachments/690217060835393684/690217295670542421/unknown.png)
+
+Foram desenhadas os sketchs dos decorativos da parte Restaurante e foi iniciada a modelagem dos itens do estabelecimento.
+
+![sketchs do restaurante](https://cdn.discordapp.com/attachments/690217060835393684/690218117917704204/Sketch_Level_01.png)
+
+![modelagem da mesa e da cadeira](https://cdn.discordapp.com/attachments/689218283731419313/691761744871293068/unknown.png)
 
 # 2ª Semana  [26/Mar, 02/Abr[
 
@@ -21,3 +34,7 @@
 # 11ª Semana [28/Mai, 04/Jun[
 
 # Período Final [04/Jun, 08/Jun]
+
+
+[PR4]: https://github.com/unimonte-games/nhom-nhom/pull/4
+[PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
