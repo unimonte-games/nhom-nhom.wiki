@@ -71,6 +71,24 @@ Implementação das rotas dos clientes.
 
 # 6ª Semana  [23/Abr, 30/Abr[
 
+Desenvolvimento da paleta de cores do cenário.
+
+Pesquisa de texturização da modelagem do cenário.
+
+![textura do chão](https://cdn.discordapp.com/attachments/690235597662453859/705147514978041936/PisoChocolate.png)
+
+Edição do GDD na gameplay.
+
+Nova fase criada.
+
+![Voxel da nova fase](https://cdn.discordapp.com/attachments/689916557018923044/702994044598354000/IMG-20200423-WA0035.jpg)
+
+![nova fase no Unity](https://cdn.discordapp.com/attachments/689916557018923044/702994107559051515/IMG-20200423-WA0036.jpg)
+
+Sketch do menu inicial.
+
+![Sketch Menu incial](https://cdn.discordapp.com/attachments/689213671351517213/705193521958748270/Sketch_Menu.JPG)
+
 # 7ª Semana  [30/Abr, 07/Mai[
 
 # 8ª Semana  [07/Mai, 14/Mai[
