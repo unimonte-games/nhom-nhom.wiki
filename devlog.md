@@ -91,9 +91,97 @@ Sketch do menu inicial.
 
 # 7ª Semana  [30/Abr, 07/Mai[
 
+Texturização das modelagens de cenário.
+
+![textura do barril](https://cdn.discordapp.com/attachments/690217060835393684/707338802275811358/unknown.png)
+
+Edição no GDD em jogabilidade.
+
+Modelagem dos mastros com vela.
+
+![mastros mdelado](https://cdn.discordapp.com/attachments/689218283731419313/707735134027382844/unknown.png)
+
+[Criação de shader (unlit) específico para os slimes, mar e para cenário (PBR)][PR41].
+
+![mar](https://user-images.githubusercontent.com/8538122/80975893-19f3c280-8df9-11ea-901f-4edb49aba25b.gif)
+
+[Integração dos cenários com jogabilidade concluída][PR27]
+
+[Bolha de desejo implementado][PR43]
+
+![bolha de desejo](https://user-images.githubusercontent.com/8538122/81227295-92f24600-8fc2-11ea-9269-b344d9c5a0f7.gif)
+
+[Multijogador implementado][PR42]
+
+
+
 # 8ª Semana  [07/Mai, 14/Mai[
 
+Modelagem do leme.
+
+![modelagem do leme](https://cdn.discordapp.com/attachments/689218283731419313/707799211286200360/unknown.png)
+
+Ilustração das comidas.
+
+![comidas](https://cdn.discordapp.com/attachments/690235597662453859/709939000156356659/image0.png)
+
+Fase interna ajustada
+
+![fase interna ajustada](https://cdn.discordapp.com/attachments/689916557018923044/707985555639500840/unknown.png)
+
+Iniciando animação dos slimes
+
+![primeira animação](https://cdn.discordapp.com/attachments/690217060835393684/709921821230759986/nhom-nhom-gif.gif)
+
 # 9ª Semana  [14/Mai, 21/Mai[
+
+Modelagem das comidas, do prato e da bandeja.
+
+![modelagem comidas](https://cdn.discordapp.com/attachments/689218283731419313/711534993343512616/unknown.png)
+
+![prato](https://cdn.discordapp.com/attachments/689218283731419313/712082462422990858/unknown.png)
+
+Recorte UV dos slimes
+
+![recorte UV](https://cdn.discordapp.com/attachments/689611716215963700/711041905621860412/unknown.png)
+
+Agora cada slime tem um contorno customizável
+
+![slimes coloridos](https://cdn.discordapp.com/attachments/690217060835393684/712020671525289994/unknown.png)
+
+Texturização das novas modelagens de fase.
+
+![modelagem mastro](https://cdn.discordapp.com/attachments/690217060835393684/710957686627368990/unknown.png)
+
+Texturização das comidas
+
+![texturização das comidas](https://cdn.discordapp.com/attachments/690217060835393684/712054014338007120/unknown.png)
+
+Texturização dos slimes
+
+![Texturização dos slimes](https://cdn.discordapp.com/attachments/690217060835393684/712357559025008680/unknown.png)
+
+Fase interna e externa sofreram alterações.
+
+![fase interna ajustada](https://cdn.discordapp.com/attachments/689916557018923044/710566264833310720/unknown.png)
+
+![fase externa ajustada](https://cdn.discordapp.com/attachments/689916557018923044/710566341337415730/unknown.png)
+
+Botões da GUI criados.
+
+![botão play](https://cdn.discordapp.com/attachments/690217060835393684/712797996802244618/Play.png)
+
+Paciência apenas fica visível quando está sendo consumida.
+
+Balão de desejo só aparece quando o pedido é pego pelo jogador e some quando recebe o prato.
+
+Limite de clientes simultâneos dentro do restaurante.
+
+Nova fase feita pra ser a primeira e mais fácil.
+
+![fase tutorial voxel](https://cdn.discordapp.com/attachments/689916557018923044/712821348094836756/unknown.png)
+
+![fase tutorial unity](https://cdn.discordapp.com/attachments/689916557018923044/712821369066225674/unknown.png)
 
 # 10ª Semana [21/Mai, 28/Mai[
 
@@ -101,10 +189,13 @@ Sketch do menu inicial.
 
 # Período Final [04/Jun, 08/Jun]
 
-
 [PR4]: https://github.com/unimonte-games/nhom-nhom/pull/4
 [PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
 [PR8]: https://github.com/unimonte-games/nhom-nhom/pull/8
 [PR9]: https://github.com/unimonte-games/nhom-nhom/pull/9
-[PR26]: https://github.com/unimonte-games/nhom-nhom/pull/26
 [PR25]: https://github.com/unimonte-games/nhom-nhom/pull/25
+[PR26]: https://github.com/unimonte-games/nhom-nhom/pull/26
+[PR27]: https://github.com/unimonte-games/nhom-nhom/pull/27
+[PR41]: https://github.com/unimonte-games/nhom-nhom/pull/41
+[PR42]: https://github.com/unimonte-games/nhom-nhom/pull/42
+[PR43]: https://github.com/unimonte-games/nhom-nhom/pull/43
