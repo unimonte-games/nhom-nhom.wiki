@@ -15,7 +15,9 @@ Foram desenhadas os sketchs dos decorativos da parte Restaurante e foi iniciada 
 
 # 2ª Semana  [26/Mar, 02/Abr[
 
-Implementação inicial da paciência, recompensa e estados dos cliente.
+Implementação inicial da paciência, recompensa e [estados dos cliente][PR8].
+
+![gif da implementação dos estados do cliente funcionando](https://user-images.githubusercontent.com/8538122/77497755-de92cb00-6e2c-11ea-85f9-a014a86c590f.gif)
 
 Continuação das modelagens e finalização dos sketchs.
 
@@ -48,3 +50,4 @@ Documentação da história do jogo.
 
 [PR4]: https://github.com/unimonte-games/nhom-nhom/pull/4
 [PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
+[PR8]: https://github.com/unimonte-games/nhom-nhom/pull/8
