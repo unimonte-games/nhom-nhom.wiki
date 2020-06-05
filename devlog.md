@@ -19,6 +19,8 @@ Implementação inicial da paciência, recompensa e [estados dos cliente][PR8].
 
 ![gif da implementação dos estados do cliente funcionando](https://user-images.githubusercontent.com/8538122/77497755-de92cb00-6e2c-11ea-85f9-a014a86c590f.gif)
 
+[Alinhamentos dos objetos pela rotação na integração][PR9].
+
 Continuação das modelagens e finalização dos sketchs.
 
 ![sketch da escada](https://cdn.discordapp.com/attachments/689213671351517213/692772708613619815/unknown.png)
@@ -28,6 +30,14 @@ Continuação das modelagens e finalização dos sketchs.
 Documentação da história do jogo.
 
 # 3ª Semana  [02/Abr, 09/Abr[
+
+Houveram algumas discussões acerca da divisão das pilastras.
+
+![discussão da pilastra](https://cdn.discordapp.com/attachments/689218283731419313/697156587034509342/Screenshot_20200407-155045_cropped.png)
+
+Foi desenhada as sketchs dos slimes.
+
+![sketchs dos slimes](https://cdn.discordapp.com/attachments/689213671351517213/696835726922219612/Sketchs_Smiles.JPG)
 
 # 4ª Semana  [09/Abr, 16/Abr[
 
@@ -51,3 +61,4 @@ Documentação da história do jogo.
 [PR4]: https://github.com/unimonte-games/nhom-nhom/pull/4
 [PR7]: https://github.com/unimonte-games/nhom-nhom/pull/7
 [PR8]: https://github.com/unimonte-games/nhom-nhom/pull/8
+[PR9]: https://github.com/unimonte-games/nhom-nhom/pull/9
