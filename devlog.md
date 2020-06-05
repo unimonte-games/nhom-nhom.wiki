@@ -15,6 +15,16 @@ Foram desenhadas os sketchs dos decorativos da parte Restaurante e foi iniciada 
 
 # 2ª Semana  [26/Mar, 02/Abr[
 
+Implementação inicial da paciência, recompensa e estados dos cliente.
+
+Continuação das modelagens e finalização dos sketchs.
+
+![sketch da escada](https://cdn.discordapp.com/attachments/689213671351517213/692772708613619815/unknown.png)
+
+![modelagem da escada, seguindo a sketch](https://cdn.discordapp.com/attachments/689218283731419313/693596901261443102/unknown.png)
+
+Documentação da história do jogo.
+
 # 3ª Semana  [02/Abr, 09/Abr[
 
 # 4ª Semana  [09/Abr, 16/Abr[
