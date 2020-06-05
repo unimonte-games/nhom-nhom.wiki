@@ -292,3 +292,8 @@ Documentação do devlog.
 [PR42]: https://github.com/unimonte-games/nhom-nhom/pull/42
 [PR43]: https://github.com/unimonte-games/nhom-nhom/pull/43
 [PR44]: https://github.com/unimonte-games/nhom-nhom/pull/44
+[PR45]: https://github.com/unimonte-games/nhom-nhom/pull/45
+[PR46]: https://github.com/unimonte-games/nhom-nhom/pull/46
+[PR47]: https://github.com/unimonte-games/nhom-nhom/pull/47
+[PR48]: https://github.com/unimonte-games/nhom-nhom/pull/48
+[PR49]: https://github.com/unimonte-games/nhom-nhom/pull/49
