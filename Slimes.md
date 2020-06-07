@@ -7,38 +7,24 @@ E nosso mundo, uma fantasiosa civilização de **Slimes** de diferentes espécie
  
 ## Slimes Jogáveis
 ### O Garçom
-![](https://i.imgur.com/r6vV26I.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/Xq4pikE.png)  
   
-Descrição
 ## Slimes Clientes
 ### Gatinha
-![](https://i.imgur.com/uhuNYAy.png)  
-`Sketch do personagem em desenvolvimento`  
-  
-Descrição
+![](https://i.imgur.com/A5IEdZu.png)  
+   
 ### Pingo
-![](https://i.imgur.com/oz7lho9.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/ogDt9pA.png)  
   
-Descrição 
 ### Lua
-![](https://i.imgur.com/5SyDbUO.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/YR8NUj9.png)  
   
-Descrição
 ### Drago
-![](https://i.imgur.com/yCkIROO.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/FunXgoa.png)  
   
-Descrição
 ### Slimesvaldo
-![](https://i.imgur.com/5qrVVPR.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/0gLyeur.png)   
   
-Descrição
 ### Sorvete
-![](https://i.imgur.com/ipMoZLX.png)  
-`Sketch do personagem em desenvolvimento`  
+![](https://i.imgur.com/jg9hB5X.png)  
   
-Descrição
