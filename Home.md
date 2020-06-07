@@ -1,5 +1,5 @@
 # Embarque na Wiki do Nhóm-Nhóm | O Restaurante Velejante
-(Inserir_imagem_aqui.png)  
+![](https://imgur.com/a/RTgqRyG) 
 ## Sinopse 🗺️🌊
 Guie o restaurante e a conheça a tripulação de jovens Slimes piratas, conhecidos mundialmente por serem cozinheiros exemplares.  
   
