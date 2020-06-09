@@ -277,7 +277,11 @@ Botões com fundo clareado.
 
 # Período Final [04/Jun, 08/Jun]
 
-Ajustes, correções, balanceamento.
+Playtests.
+
+Balanceamento das fases, considerando também a quantidade de jogadores.
+
+Ajustes e correções finais.
 
 Documentação do devlog.
 
